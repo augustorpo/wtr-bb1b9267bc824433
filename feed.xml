@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/wtr-bb1b9267bc824433/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Signal &amp; Noise is a personal podcast made for Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 13 Nov 2026 11:49:58 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 20:39:49 -0500</lastBuildDate>
     <itunes:author>Signal &amp; Noise</itunes:author>
     <itunes:summary>Signal &amp; Noise is a personal podcast made for Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</itunes:summary>
     <itunes:subtitle>A personal deep-dive podcast made for Augusto Restrepo.</itunes:subtitle>
@@ -19,6 +19,52 @@
       <itunes:category text="Investing"/>
     </itunes:category>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>A $116 Billion Quarter and an Empty CEO Chair</title>
+      <description>Thesis Check special: Nvidia Q3 fiscal 2027 (quarter ended Oct 25, reported Tue Nov 17, 2026 after the close; recorded ~3 hours later). Max (bull) and Lena (skeptic) go through the numbers, the first call with interim CEO Colette Kress and no founder, the commitments and guarantees, the stock's 28% slide, and what it does to the AI Infrastructure stop-lights. This is an extra episode; the full AI Infrastructure Thesis Check (Broadcom, TSMC, Korea memory, base-layer fund, Nvidia) still runs Dec 15, after Broadcom.
+
+Headline numbers (Nvidia release / CFO commentary; consensus per LSEG via CNBC): revenue $115.8B (+103% y/y, +20% q/q) vs ~$109.1B expected and vs its own $108B guide; non-GAAP EPS $2.68 vs $2.48; Data Center $107.6B (+110% y/y, +21% q/q) vs ~$101.9B (StreetAccount); non-GAAP gross margin 74.9% vs ~74.0%. Q4 guide $130B +/-3% (14-week quarter, no China data center compute) vs ~$125.1B; gross margin 71-72% ("Q4 the bottom", 72-73% in FY28 per management); FY28 revenue growth outlook raised to ~75% from ~70%. Free cash flow ~$43.8B; $28.1B returned; $227.3B buyback authorization left. Stock: closed $155.46 (-0.4%), ~$161.30 after hours (about +3.8% as of ~8:20 PM ET), -28% since Oct 26, ~24% below its 200-day average.
+
+Commitments (CFO commentary): supply commitments $390B (from $279B, mostly memory); total future commitments $518B; guarantees max exposure $118B ($105B SB Energy/OpenAI Ohio campus, none paid, first effective FY29); neocloud commitments up to $32B; DSO 64 days (from 60); inventory $39.7B (from $31.6B). Four direct customers are each 11-13% of revenue.
+
+Stop-lights (SUGGESTIONS ONLY; the tracker was not changed): C1 star, beat-and-raise, stays green. C2, data center growth y/y, by the letter yellow (117% to 110%). C3, gross margin guide, by the letter red (74.9% actual vs 71.5% guide midpoint, ~-340 bp; pre-announced in August, management calls Q4 the bottom). With all three lights different, the tracker's rule makes the overall light yellow (buy rules v3: no new money instead of hold). Suggested new watch items: leadership/governance and the guarantee/neocloud commitment totals.
+
+Our own arithmetic (not Nvidia's): Q4 on a 13-week basis ~ $121B (+~4% q/q); FY28 at +75% on FY27 of ~$424B ~ $740B. Back-of-envelope.
+
+Chapters: 1. A hundred and sixteen billion, and a stock down twenty-eight percent; 2. The empty chair; 3. Inside the beat: Rubin, hyperscalers and a rental market that's heating up; 4. Call-in: Rhys, who used to buy memory for server makers; 5. The part Lena cares about: commitments, guarantees and who pays; 6. The fine print on a hundred and thirty billion; 7. Twenty-eight percent in three weeks: what the stock was telling us; 8. The stop-lights: green star, yellow, red; 9. Verdict: great quarter, thinner thesis, and the dates ahead.
+
+Unverified / company-reported: Rubin ~$20B, GPU rental prices, token price decline and $2.5T cloud backlog are Nvidia statements from the call; the Alice Huang spy allegation is an allegation (China denies; Nvidia says it has no evidence of chip diversion); a WSJ report of an SEC examination mentioned in Reuters commentary was not confirmed; Culper Research's 20% China claim is a short seller's claim. Analyst data from Robinhood was last refreshed Nov 12 (before the print). After-hours prices can reverse by the open.
+
+Sources: Nvidia Q3 FY27 press release and CFO commentary (Nov 17); CNBC live coverage (Nov 17, LSEG/StreetAccount/FactSet figures); Reuters via Investing.com (Nov 17); The Verge (Nov 17); earnings call transcript excerpts (Investing.com, StockAnalysis); Reuters/CNBC/BBC on the Nov 5 selloff; Robinhood market data (quotes, history, 200-day average, analyst ratings); the Signal &amp; Noise tracker (2026-Q3) and buy rules v3. Rhys and Fiona are fictional call-in guests; their comments are illustrative. Not investment advice.
+
+Chapters: 1. A hundred and sixteen billion, and a stock down twenty-eight percent; 2. The empty chair; 3. Inside the beat: Rubin, hyperscalers and a rental market that's heating up; 4. Call-in: Rhys, who used to buy memory for server makers; 5. The part Lena cares about: commitments, guarantees and who pays; 6. The fine print on a hundred and thirty billion; 7. Twenty-eight percent in three weeks: what the stock was telling us; 8. The stop-lights: green star, yellow, red; 9. Verdict: great quarter, thinner thesis, and the dates ahead.</description>
+      <itunes:summary>Thesis Check special: Nvidia Q3 fiscal 2027 (quarter ended Oct 25, reported Tue Nov 17, 2026 after the close; recorded ~3 hours later). Max (bull) and Lena (skeptic) go through the numbers, the first call with interim CEO Colette Kress and no founder, the commitments and guarantees, the stock's 28% slide, and what it does to the AI Infrastructure stop-lights. This is an extra episode; the full AI Infrastructure Thesis Check (Broadcom, TSMC, Korea memory, base-layer fund, Nvidia) still runs Dec 15, after Broadcom.
+
+Headline numbers (Nvidia release / CFO commentary; consensus per LSEG via CNBC): revenue $115.8B (+103% y/y, +20% q/q) vs ~$109.1B expected and vs its own $108B guide; non-GAAP EPS $2.68 vs $2.48; Data Center $107.6B (+110% y/y, +21% q/q) vs ~$101.9B (StreetAccount); non-GAAP gross margin 74.9% vs ~74.0%. Q4 guide $130B +/-3% (14-week quarter, no China data center compute) vs ~$125.1B; gross margin 71-72% ("Q4 the bottom", 72-73% in FY28 per management); FY28 revenue growth outlook raised to ~75% from ~70%. Free cash flow ~$43.8B; $28.1B returned; $227.3B buyback authorization left. Stock: closed $155.46 (-0.4%), ~$161.30 after hours (about +3.8% as of ~8:20 PM ET), -28% since Oct 26, ~24% below its 200-day average.
+
+Commitments (CFO commentary): supply commitments $390B (from $279B, mostly memory); total future commitments $518B; guarantees max exposure $118B ($105B SB Energy/OpenAI Ohio campus, none paid, first effective FY29); neocloud commitments up to $32B; DSO 64 days (from 60); inventory $39.7B (from $31.6B). Four direct customers are each 11-13% of revenue.
+
+Stop-lights (SUGGESTIONS ONLY; the tracker was not changed): C1 star, beat-and-raise, stays green. C2, data center growth y/y, by the letter yellow (117% to 110%). C3, gross margin guide, by the letter red (74.9% actual vs 71.5% guide midpoint, ~-340 bp; pre-announced in August, management calls Q4 the bottom). With all three lights different, the tracker's rule makes the overall light yellow (buy rules v3: no new money instead of hold). Suggested new watch items: leadership/governance and the guarantee/neocloud commitment totals.
+
+Our own arithmetic (not Nvidia's): Q4 on a 13-week basis ~ $121B (+~4% q/q); FY28 at +75% on FY27 of ~$424B ~ $740B. Back-of-envelope.
+
+Chapters: 1. A hundred and sixteen billion, and a stock down twenty-eight percent; 2. The empty chair; 3. Inside the beat: Rubin, hyperscalers and a rental market that's heating up; 4. Call-in: Rhys, who used to buy memory for server makers; 5. The part Lena cares about: commitments, guarantees and who pays; 6. The fine print on a hundred and thirty billion; 7. Twenty-eight percent in three weeks: what the stock was telling us; 8. The stop-lights: green star, yellow, red; 9. Verdict: great quarter, thinner thesis, and the dates ahead.
+
+Unverified / company-reported: Rubin ~$20B, GPU rental prices, token price decline and $2.5T cloud backlog are Nvidia statements from the call; the Alice Huang spy allegation is an allegation (China denies; Nvidia says it has no evidence of chip diversion); a WSJ report of an SEC examination mentioned in Reuters commentary was not confirmed; Culper Research's 20% China claim is a short seller's claim. Analyst data from Robinhood was last refreshed Nov 12 (before the print). After-hours prices can reverse by the open.
+
+Sources: Nvidia Q3 FY27 press release and CFO commentary (Nov 17); CNBC live coverage (Nov 17, LSEG/StreetAccount/FactSet figures); Reuters via Investing.com (Nov 17); The Verge (Nov 17); earnings call transcript excerpts (Investing.com, StockAnalysis); Reuters/CNBC/BBC on the Nov 5 selloff; Robinhood market data (quotes, history, 200-day average, analyst ratings); the Signal &amp; Noise tracker (2026-Q3) and buy rules v3. Rhys and Fiona are fictional call-in guests; their comments are illustrative. Not investment advice.
+
+Chapters: 1. A hundred and sixteen billion, and a stock down twenty-eight percent; 2. The empty chair; 3. Inside the beat: Rubin, hyperscalers and a rental market that's heating up; 4. Call-in: Rhys, who used to buy memory for server makers; 5. The part Lena cares about: commitments, guarantees and who pays; 6. The fine print on a hundred and thirty billion; 7. Twenty-eight percent in three weeks: what the stock was telling us; 8. The stop-lights: green star, yellow, red; 9. Verdict: great quarter, thinner thesis, and the dates ahead.</itunes:summary>
+      <itunes:author>Signal &amp; Noise</itunes:author>
+      <enclosure url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-nvda-2026-11-17.mp3" length="17425618" type="audio/mpeg"/>
+      <guid isPermaLink="false">thesis-nvda-2026-11-17</guid>
+      <pubDate>Tue, 17 Nov 2026 20:39:49 -0500</pubDate>
+      <itunes:duration>00:29:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-nvda-2026-11-17.transcript.txt" type="text/plain" language="en"/>
+      <podcast:chapters url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-nvda-2026-11-17.chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Loud Rumors, Thin Receipts</title>
       <description>Thesis Check special: New Rails (first coverage; news window ~Oct 12–Nov 13, 2026, weighted to the Oct 29 Binance hack onward). Max (bull) and Lena (skeptic) start with a deep look at this week's crypto flush and the Binance rumors. Then they cover Robinhood's October numbers, Nu's record Q3 and the four tokens (Solana, XRP, Jito, Hyperliquid), checked against the DRAFT New Rails framework from Nov 3.

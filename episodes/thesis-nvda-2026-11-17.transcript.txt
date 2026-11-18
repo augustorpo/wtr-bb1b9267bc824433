@@ -1,0 +1,146 @@
+Lena: A hundred and sixteen billion dollars. That's what Nvidia sold in three months. More than double a year ago. Net profit of sixty-five billion. A new record.
+Max: And the stock? Up about four percent after hours. Which gets it back to roughly where it closed last Friday.
+
+Lena: Right. Because it's still down about twenty-eight percent in three weeks. A hundred and fifty-five dollars at the close tonight, down from two sixteen on October twenty-sixth. Lowest since July of last year.
+Max: The biggest quarter Nvidia has ever had, and the market's reaction is a shrug. That's the whole episode, honestly. Why.
+Lena: Welcome to Thesis Check. This is a special, Nvidia, about three hours after the numbers. It's in the A-I Infrastructure thesis, which gets its full check on December fifteenth after Broadcom. We didn't want to wait four weeks on this one.
+Max: Quick reset on the thesis. A-I Infrastructure is the picks-and-shovels bet. Nvidia, Broadcom, TSMC, the Korea memory fund, and a base-layer A-I tech fund. Three conditions per name.
+Lena: For Nvidia. C-one star, the one that can kill the thesis, is beat-and-raise. Did revenue beat Nvidia's own guide, and is next quarter's guide above this quarter's actual. C-two is data center revenue growth, year over year, is it holding up. C-three is gross margin, is it holding or falling.
+Max: Coming in, the lights were green star, green, yellow. Overall green. Tonight we find out whether that survives. Spoiler, one of these moves, and it might be two.
+Lena: Okay. The scoreboard. Revenue, one fifteen point eight billion. The Street, according to LSEG, wanted about one oh nine. That's a beat of about six percent. And Nvidia's own guide, back in August, was a hundred and eight billion, so seven percent above its own midpoint.
+Max: Earnings per share, two sixty-eight adjusted, against two forty-eight expected. About eight percent above.
+Lena: Data center, a hundred and seven point six billion. Up a hundred and ten percent from a year ago, up twenty-one percent from last quarter. The Street was looking for about a hundred and two.
+Max: Gross margin, seventy-four point nine percent. The Street wanted about seventy-four. So a beat there too.
+
+Lena: And the guide. Next quarter, a hundred and thirty billion, give or take three percent. The Street was at about a hundred and twenty-five. And, this is the one everyone was waiting for, the full-year outlook for next fiscal year. Nvidia had previously said about seventy percent growth. Tonight the interim C-E-O said about seventy-five.
+Max: Raised. On the first call after the founder left. And, to be fair, with zero China data center revenue assumed.
+Lena: Zero. We'll come back to that, because that's not the same as zero in the quarter that just ended.
+Max: So bull case in one breath. Beat on revenue, earnings, data center and margin. Raised next quarter. Raised next year. Buyback authorization still huge. Cash flow of about forty-four billion in one quarter. And the stock is trading at under eleven times the next twelve months of earnings, according to FactSet via CNBC. That's the cheapest of the mega-caps by a mile.
+Lena: And my version in one breath. The market doesn't doubt the quarter. It doubts the next two years. Who's running this, whether the customers can pay, whether a hundred and thirty billion has an asterisk on it, and whether this is peak margin. Beating a number is easy. Being believed is the hard part.
+Max: One thing before we dig in. Everything tonight is from the Nvidia press release and C-F-O commentary, the call, and CNBC and Reuters coverage. Where something is a rumor or from one source, we'll say so.
+Lena: Plan. First the empty chair, because that's what the call was really about. Then what's inside the beat. A caller on margins. Then the commitments and guarantees, which is where I'm going to spend my time. Then the stock, then the lights.
+Max: Go.
+
+Lena: So the call. It did not start with numbers. It started with the board chair, Harvey Jones, who's held that title for about a week. He said Jensen Huang resigned after disclosing personal behavior "inconsistent with the company's code of conduct, standards and cultural norms."
+Max: And then the line everyone quoted. The board "unanimously accepted his resignation and does not intend to reinstate Jensen as C-E-O." And that Nvidia would not take questions on the circumstances or the investigation.
+Max: Let's lay out the timeline for anyone who missed it. It's been a rough ten days. November sixth, the New York Times reports a businesswoman close to Jensen is suspected of being a Chinese intelligence asset. Her name is Alice Huang, no relation. November eighth, Jensen admits an affair in a company email. Then Thursday, he's out. Resigned as C-E-O and from the board.
+Lena: And all of this, "alleged" is doing real work. The affair he's admitted. The spy claim is an allegation, China denies it, and Nvidia's own line is that it has no evidence of any diversion of chips.
+Max: Colette Kress, the C-F-O for thirteen years, is now interim C-E-O and still C-F-O. First earnings call in the chair. And her message was, nothing changes. "Business as usual." Customers, suppliers, partners, "all a hundred percent behind us." She said TSMC visited this week.
+Lena: Two more pieces of news from the day. The board created a national security and export controls committee. That is the first big governance move since Jensen left. And the search firm, Heidrick and Struggles, is running the C-E-O hunt.
+Max: Also, in the Q-and-A, Nvidia put up Ian Buck, a veteran who helped build CUDA, the software that makes the chips useful. Some analysts see him as a C-E-O candidate. That's their read, not anything Nvidia said.
+Lena: And Jensen himself released a statement today. He said he'd be honored to return if the board decides that's in the best interest of shareholders, employees, the company and America. There's a petition with close to two hundred thousand signatures. Elon Musk and others want him back. Jeff Bezos said today that if it's not Jensen, don't hire an outsider.
+Max: And the board said no. For now.
+Lena: Here's what I find interesting. Look at who's quoted in the Reuters roundup tonight. One strategist says the franchise is intact, demand hasn't moved. Another says, "the stink on this company hasn't worn off yet."
+Lena: But Mizuho, which cut its target from two fifty to two twenty, put it this way, Jensen was viewed as the global dealmaker, the "A-I banker." And Morgan Stanley trimmed its data center estimates for the next two years by about ten percent, on the Huang news. More than twenty analysts have cut targets in the last nine days, per FactSet.
+Max: And that's the part I think matters for the thesis. Jensen didn't just design the roadmap. He financed the ecosystem. He decided which neocloud got chips first. He put together the financing programs.
+Lena: Whether Colette Kress has the same pull on Wall Street is, in CNBC's words, unclear. And on that very point, she said tonight, Nvidia would be "rigorously evaluating future investments, commitments and guarantees" and "disciplined" with capital.
+Lena: One more unverified thing. A Reuters commentator mentioned a Wall Street Journal story about an S-E-C examination. We couldn't confirm the details tonight, so treat it as a rumor.
+Lena: And the thing to watch isn't whether the search finishes. It's whether any customer or supplier acts like the chair is empty.
+
+Max: Okay, let's get into what was actually in the quarter. Because I think the headline undersells it.
+Lena: Go.
+Max: The new chip platform, Vera Rubin. First quarter of production shipments, and Kress said it generated nearly twenty billion dollars. That's about a sixth of total revenue, in its very first quarter. She called it the fastest product ramp in Nvidia's history. Nvidia's release says racks are running at CoreWeave, Google Cloud, Microsoft Azure, Oracle and Nebius.
+Max: Segments. Hyperscale, the big clouds, sixty billion, up twenty-three percent from last quarter, up seventy-one percent from last year. And the other bucket, A-I clouds, industrial and enterprise, forty-seven and a half billion. Up eighteen percent from last quarter, and almost triple from a year ago.
+Lena: That second bucket is the one with the neoclouds and the frontier labs, the labs starting to build their own data centers. Nvidia said frontier labs, think OpenAI and Anthropic, will be about fifteen percent of data center sales this year.
+Max: And then demand talk. Kress said, quote, "incredibly, we are seeing demand acceleration even at our scale." And a couple of things from the call that I want to flag as the bull's best evidence. Token prices have fallen almost sixty percent since May, and that's pushing usage up. Nvidia says GPU rental prices are rising across generations. Hopper chips, the old ones, re-contracted at up to double their original price. The newer B-three-hundred rental rates up more than sixty percent since launch.
+Lena: Which, if true, is a real answer to the bear story that the old chips become worthless. But it's Nvidia's own description of the rental market. I'd want a third party to confirm it.
+Max: Fair. And Kress also said the cloud industry backlog is two and a half trillion dollars, up from two trillion three months ago. Again, that's what she said, not something we can check tonight.
+
+Lena: I'll give you the demand. I'm not going to fight on demand tonight. Compute is sold out, nobody's arguing. The questions are who pays, what it costs Nvidia to deliver it, and how much of next year's number is already spoken for.
+Max: Oh, it is. And we'll get there. Two more business lines. Edge computing, that's gaming, workstations, robotics, eight point two billion, up forty-two percent, above the Street's seven and a half. And Kress said C-P-U revenue should more than double next year.
+Lena: And now the part of the bull case that's more fragile. China. In the quarter that just ended, Nvidia shipped two point four billion dollars of licensed Hopper chips to China.
+Max: And for next quarter, the guide assumes zero China data center compute revenue.
+Lena: Right. So a hundred and thirty billion is without a number that was about two percent of this quarter's revenue. That makes the guide look more conservative. Good for the bull.
+Max: Yes. But then on Monday, the Commerce Department issued a rule requiring data center operators in countries like Singapore, Indonesia, Malaysia and Thailand to get a U.S. license. It's aimed at the rental loophole, companies reaching Nvidia chips from third countries by remote access.
+Max: And that's the honest unknown. How much of the southeast Asia data center business was ultimately aimed at Chinese customers? Culper Research, a short seller, claimed twenty percent of last year's compute revenue was China-driven. Nvidia denies physical diversion. Nobody has proven the number either way.
+
+Lena: Quick one. Gross margin is the C-three story, and I want someone who's lived inside it. We've got a caller. Rhys is a made-up character, a Sydney-based supply chain guy who spent years buying memory for server makers. Rhys, welcome.
+Rhys: Cheers. Happy to be here, although you've picked a week.
+Max: Rhys, Nvidia just guided gross margin down to about seventy-one to seventy-two percent next quarter, from seventy-five. What's going on?
+Rhys: Two things stacking. A new platform in its first quarter of volume is always a worse-margin product than the one in its prime. Yields, packaging, rework, all of it. Nvidia said as much, margin dipped slightly this quarter because of the early Rubin ramp. And second, memory. The high-bandwidth memory on these things is the most expensive part that isn't the chip, and prices have been going up.
+Lena: And Nvidia's supply commitments went from two hundred and seventy-nine billion to three hundred and ninety billion in one quarter, mostly memory.
+Rhys: Right. And that's the part I'd stare at. That's a hundred and eleven billion dollars of additional promises in ninety days. They're locking in supply for years. Which is smart if demand holds, because you can't make the chips without it. And it's a painful if it doesn't, because you've promised to buy it anyway.
+Max: Kress said the fourth quarter is the bottom, and margins go to seventy-two to seventy-three percent next fiscal year.
+Rhys: That's management's expectation, so I'd treat it as a target. The way margins recover is the new platform matures and Nvidia can pass through more of the memory cost. Both are plausible. Neither is guaranteed.
+Lena: And the fourth quarter guide was actually already in the August outlook, so it's not a new shock.
+Rhys: Which is why I'd say the quarter is fine and the trend is the thing. Seventy-five, seventy-four point nine, seventy-one and a half. That's the shape. If it comes back to seventy-two or seventy-three, it's a dip. If it doesn't, that's a different business.
+Max: Thanks, Rhys.
+Rhys: Anytime. Mind the memory.
+
+Lena: Okay. My chapter. Max, you've got a hundred and thirty billion. I've got a page of the C-F-O commentary titled "Commitments."
+Max: Of course you do.
+Lena: Total future commitments, supply and capacity, cloud service agreements, data center leases, equity investments, capital spending, five hundred and eighteen billion dollars. As of October twenty-fifth. That's from Nvidia's own commentary.
+Max: That's about four quarters of revenue at the new guide, by our math. So it's sized to demand.
+Lena: Or it's matched to a forecast. Layer two. Guarantees. Nvidia's maximum exposure is a hundred and eighteen billion dollars. A hundred and five billion of that is credit support for a campus in Ohio, run by SB Energy, that will host Nvidia hardware for OpenAI under twenty-year leases. About four and a quarter gigawatts.
+Max: Which Nvidia says only takes effect building by building as each is completed. The first isn't expected until fiscal twenty twenty-nine. And, quote, "to date, we have not made any payments related to our guarantees."
+Lena: True. And that's the line the bull case leans on. It's also a line that tells you Nvidia has guaranteed rent on a customer's data center. For a company that sells chips.
+
+Max: On a twenty-year lease, and Nvidia says the exposure shrinks as OpenAI pays rent.
+Lena: Over twenty years. California's attorney general sued OpenAI on Monday over its safety practices. I'm not saying that's the risk. I'm saying the risk is the concentration. Four direct customers are each between eleven and thirteen percent of revenue. Two of them are eighteen and seventeen percent of receivables.
+Max: And the receivables number, days sales outstanding, went up from sixty to sixty-four days. Nvidia says Rubin shipment timing and longer payment terms for large multi-quarter deals with, quote, investment-grade customers.
+Lena: Plus inventory, thirty-nine point seven billion, up from thirty-one point six, so up about a quarter in three months. Explained as the Rubin ramp. And thirty-two billion in neocloud commitments that only trigger if the neoclouds secure financing.
+Lena: And if it shrinks, it's less of a risk for Nvidia, and it's also less of the demand that's been funding the neocloud buildout. That's the circle. Nvidia's chips, financed by Nvidia's backstops, produce Nvidia's revenue.
+Max: And yet, neocloud stocks, CoreWeave, Nebius, Iren, were up eight to ten percent after hours tonight. Because the guide told them the buildout's alive.
+Lena: Let me bring in someone who's actually lived this. We've got another caller. Fiona is a made-up character, a London-based former credit analyst who used to underwrite data center financings. Fiona?
+Fiona: Hello. Happy to help, although I should say I'm no fan of any story where the supplier is also the bank.
+Max: Is it a real concern or a spreadsheet one?
+Fiona: It depends on what the guarantee is guaranteeing. A guarantee on a building with a creditworthy tenant is a very different animal from a guarantee on a company that's still burning cash. The Ohio structure, as Nvidia describes it, pays out only if the partner defaults on the lease. So the question is who the tenant is and how long it's good for. Twenty years is a very long time in this industry.
+Lena: And the zero payments.
+Fiona: Zero is true today because nothing's been completed yet. The first building isn't expected until twenty twenty-nine. So the number to watch isn't payments, it's the maximum exposure, and any change in how Nvidia describes it.
+Lena: Thanks, Fiona.
+Fiona: Cheers. Watch the footnotes.
+Max: Counterpoint, and I'll keep it short. Free cash flow of forty-four billion in one quarter. Twenty-eight billion returned to shareholders. Two hundred and twenty-seven billion left on the buyback. Cash of fifty-three billion. This isn't a company stretching for survival. It's a company deciding how to spend an enormous amount of cash.
+Lena: I agree. It's a funding choice, not a funding crisis. My point is the thesis doesn't just depend on Nvidia's numbers. It depends on whether the people Nvidia's financing can pay for it.
+
+Lena: Re-hook. Still to come, the stock, and what happens to the stop-lights. First, I want to read the fine print on the guide, because there's an extra week in it.
+Max: The extra week.
+Lena: Nvidia's fourth quarter is fourteen weeks, not thirteen. It says so right in the outlook. So a hundred and thirty billion over fourteen weeks is about a hundred and twenty-one billion on a thirteen-week basis. That's our back-of-envelope, not Nvidia's. It's about four percent above this quarter's one fifteen point eight.
+Max: Which is still growth, and above the Street's hundred and twenty-five billion.
+Lena: Above, yes, though we don't know how much of the Street's number already counted that extra week. It's a smaller sequential step than it looks. Last quarter's step was twenty percent. This one is four, on like-for-like weeks.
+Max: And that's with China at zero, which means Nvidia swapped out two point four billion of China revenue and still guided up. I'd call it a clean guide.
+Lena: Okay. And the full year. Revenue growth of about seventy-five percent next fiscal year, on a base that's now higher. Nine months of this year are two hundred and ninety-four billion. Add the fourth quarter guide and the year is about four hundred and twenty-four. Seventy-five percent on top of that is about seven hundred and forty billion. Our math again. LSEG's consensus had sales topping about six ninety before tonight.
+Max: Seven hundred and forty billion dollars. In a year. From one company.
+Lena: And Kress said that outlook "considers data center readiness, the strength and durability of end customer demand, and our customers' access to capital." That last phrase is worth underlining. Access to capital.
+Max: That's the whole debate in one sentence.
+
+Max: So the tape. It's been brutal, and it's not mostly about earnings.
+Lena: Walk it.
+Max: October twenty-sixth, two sixteen. Then a slow bleed. Then November fifth, down nine percent in one day, to about one eighty-two. That was the midterm-election selloff. Democrats won big, the market worried about A-I regulation and slower data center construction, and the Nasdaq fell five and a half percent, its worst day since the tariff shock of April twenty twenty-five.
+Lena: So the first leg down wasn't Jensen. It was Washington. Nvidia fell nine percent that day, chip stocks as a group about twelve.
+Max: Then the Jensen news. Monday November ninth, the stock opened about seven percent below Friday's close, around one seventy-three. Then Thursday, when the resignation news hit, Nvidia opened near one fifty-one, hit a low of about one forty-nine, and closed at one sixty-six, up from the open. On the heaviest volume of the stretch.
+Lena: And then Friday, Monday, Tuesday, all down again. Six straight weekly losses, the longest since twenty twelve, per CNBC. Twelve down days out of the last fifteen, per Reuters. Closing tonight at one fifty-five forty-six, and after hours about one sixty-one thirty. Up about four percent.
+
+Max: That's about twenty-four percent below the two-hundred-day average, two oh four. So this is a stock that has been completely de-rated.
+Lena: And the analysts. Robinhood's consensus before tonight was fifty-six buys, fifteen holds, one sell. Back on October twenty-sixth it was sixty-nine buys, two holds, one sell. So about thirteen buys moved to hold in three weeks. The average target fell about seventeen percent, from three thirty-four to two seventy-seven. That data was last refreshed November twelfth, so it doesn't include any reaction to tonight.
+Max: And the average target is still seventy-eight percent above the stock. That's what a consensus does when it hasn't caught up.
+Max: Also, the read-through. Neoclouds up eight to ten percent after hours. Broadcom and TSMC both ticking up after hours too. If Nvidia says demand is fine, the whole chain exhales.
+Lena: Reminder, we're talking about after-hours prices on a day with no call in the regular session. They can reverse by the open. I wouldn't put anything on an extended-hours number.
+
+Max: Okay, the part that changes the dashboard. A reminder, everything we say here is a suggestion for the advisor. We never change the tracker. So, three conditions, by the letter of the rules.
+Lena: C-one star, the one that can kill the thesis. Beat-and-raise. Green means revenue beat the midpoint of Nvidia's own guide, and next quarter's guide is above this quarter's actual. Revenue was a hundred and fifteen point eight against a midpoint of a hundred and eight. Next quarter's guide, a hundred and thirty, is above one fifteen point eight. Green, no argument. Holds.
+Max: C-two. Data center revenue growth, year over year. The rule is a trend rule, green if growth held within about two points, yellow if it slowed by more than two points for one quarter. Last quarter data center was up a hundred and seventeen percent. This quarter, a hundred and ten. That's seven points of slowing.
+Lena: Which, by the letter, is yellow.
+Max: And I'd argue that's the wrong signal. Sequential growth actually sped up, eighteen percent to twenty-one. The slowdown is because last year's comparison got tougher. And the extra week in the fourth quarter helps it again.
+Lena: I'd say the rule is the rule, and the point of a rule written in advance is we don't get to explain away the inconvenient reading. Also, for the record, CNBC puts next quarter's total revenue growth at about ninety percent, versus a hundred and three this quarter. So the slowing continues.
+Lena: C-three. Gross margin. Green if the margin guide is flat, up, or down less than half a point. Yellow if it falls half a point to a point and a half for one quarter. Red if it falls more than a point and a half. The guide's midpoint is seventy-one and a half. This quarter's actual was seventy-four point nine. That's down about three and a half points.
+Max: Red. By the letter.
+
+Lena: By the letter. And you're going to say it was telegraphed in August, management calls it the bottom, and that it's coming from a new product ramp, and not from pricing pressure.
+Max: I am going to say that, and I'm also going to say the rule was written for a gradual drift, not a planned step-down when a new platform launches. If the margin goes back to seventy-two or seventy-three next year, that was a trough, not a trend.
+Lena: Which is a fair argument. But we also can't verify it tonight. It's management's forecast. The rule says red. I'd flag the light red, add a footnote, and wait for fiscal Q1.
+Lena: So the arithmetic. The tracker's overall rule is, if the star is red, overall is red. Otherwise the majority wins. And if all three lights differ, overall is yellow.
+Max: Green star, yellow, red. All three different.
+Lena: So the suggested overall for Nvidia moves from green to yellow. Even if you take Max's more generous reading on C-three, so green star, yellow, yellow, that's yellow by majority anyway.
+Lena: And under the buy rules, a yellow thesis means no new money, instead of the hold you had. The position isn't sold. The rules never sell. And the kill-committee trigger, that's only for a red star or two reds in a row. That is not tonight.
+Max: And for the thesis as a whole, five names. Broadcom, TSMC, the Korea memory fund, the base-layer fund, and Nvidia. The other four aren't updated tonight. Broadcom is at three forty-two, up about four percent since October twenty-sixth. TSMC is at three sixty, down about fifteen percent since then. We'll do the whole thing properly on December fifteenth.
+Lena: One more risk to put on the list for the thesis, outside the numbers. Leadership, the thing the lights don't measure. The tracker has no light for who's running the company.
+Max: Good point. That's a suggestion for the advisor. Add a watch item, key-person and governance, until there's a permanent C-E-O.
+
+Max: So, verdict time. I'll go first. This was a clean beat-and-raise in the middle of a real stress test. Beat, raise, and the stock is up after hours. The hardest numbers were fine.
+Lena: Mine. The numbers are fine. The foundations got a bit more complicated. The margin is falling, the growth rate is slowing, the commitments are rising, and nobody's in the chair. Any one of those is manageable. The combination is why the lights move.
+Max: So the headline. Quarter, green. Thesis, yellow, on the suggested lights. Stock, cheap, with a big asterisk.
+Lena: Biggest risk, in one line. The people who need to buy next year's chips need access to capital, and part of that capital is tied to Nvidia's own guarantees and investments.
+
+Lena: And the dates. Tomorrow, analyst notes and target changes, and Palo Alto Networks reports after the close. Wednesday evening, Anthropic prices its I-P-O. Thursday it starts trading, and Nvidia's an investor and a supplier. Nvidia's ten-Q is due in the coming weeks. Dividend record date December second, pay date December twenty-third. Broadcom around December ninth, which is an estimate. And on December fifteenth, the full A-I Infrastructure check. And the C-E-O search, the Wachtell probe, and whatever China does after the new export rule. No dates on those.
+Max: I'll give you that this is a very different company than the one we reviewed on October fourth. The numbers are better. The questions are bigger.
+Max: See you next time.
