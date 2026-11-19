@@ -1,0 +1,188 @@
+Max: Nine point seven three billion dollars. That's Palo Alto Networks' next-generation security A-R-R tonight, up sixty-six percent in a year. And about a hundred and seventy million above the top of its own guide.
+Lena: And then, almost as an afterthought, they announced they're buying an A-I lab. Four and a half billion dollars, all in stock.
+Max: The stock loved it. About three seventy after hours, per Robinhood market data around eight P-M. That's up roughly nine percent from the close. Reuters had it closer to ten.
+
+Lena: And that's on top of a ten percent jump during the regular session, before the numbers even came out. So, two big days stacked in one.
+Max: Which still leaves it about six percent below where it started October, around three ninety-six. That's how rough the last seven weeks were.
+Lena: Welcome to Thesis Check. Tonight, A-I Verticals, a couple of hours after Palo Alto reported. The idea behind this thesis, in one line: companies that sell A-I as a product to real customers, not the companies selling the shovels.
+Max: Five names. Palantir, Robinhood, Duolingo, Palo Alto and Alphabet. Three conditions each, and the starred one, the C-one star, is the one that can kill the thesis on its own. If the star goes red, the name goes red.
+Lena: Coming in, the tracker had four greens and one red. The red was Duolingo. Tonight, by our reading, that board changes. Duolingo might flip all the way to green, and Robinhood slips to yellow.
+Max: Spoiler alert, delivered with zero chill.
+Lena: Everything we say about lights is a suggestion for Augusto and the advisor. The tracker itself doesn't change tonight.
+Max: Plan. Palo Alto first, the numbers and the three lights. Then a caller who used to buy this stuff at a bank. Then the A-I lab deal, because Lena has thoughts.
+Lena: I have several thoughts.
+Max: Then Duolingo, Palantir, Alphabet and Robinhood, and a verdict.
+
+Lena: Okay, the scoreboard. Revenue, three point four four billion, up thirty-nine percent. LSEG had the Street at three point three one. So about a four percent beat.
+Max: Adjusted earnings per share, a dollar and five cents, against ninety-seven cents expected. That's eight cents above their own guide too.
+Lena: Remaining performance obligations, the signed-but-not-yet-recognized backlog, twenty-one billion, up thirty-five percent. And Palo Alto points out that revenue growth and R-P-O growth both accelerated from last quarter.
+Max: Now the one that matters for us. Next-gen security A-R-R. They guided nine fifty-four to nine fifty-six. They did nine seventy-three. Arora called it one of the biggest A-R-R beats in the company's history.
+Lena: And by our math, that's about six hundred thirty million of net new A-R-R in the quarter, from nine point one at the end of July. In what they keep reminding us is the seasonally slow quarter.
+Max: And here's the part I love. The full-year guide. Next-gen A-R-R for the year was eleven point one at the midpoint. Now it's eleven and a half. That's up about three hundred seventy-five million. The quarter beat by about one seventy-five. They raised by more than double the beat.
+Lena: Fine, that's a real raise. Revenue for the year goes from about fourteen point one five to fourteen and a half billion. Twenty-six to twenty-seven percent growth. The Street was at about fourteen point one six. Earnings guide goes from about four seventeen to four twenty-eight.
+Max: Platformizations, which is their word for a customer consolidating onto several Palo Alto platforms, hit a record. About a hundred and seventy net new in the quarter. More than the last two first quarters combined.
+Lena: Where's it coming from? Give me the pieces.
+Max: All three segments accelerated, per the company. Network and A-I security, their biggest, grew twenty percent to two point three billion. SASE, the secure remote access stuff, A-R-R up thirty percent. Firewall bookings up twenty-eight percent over the last twelve months, hardware and software both.
+Lena: Hardware firewalls growing in twenty twenty-six. Somebody check the calendar.
+Max: Arora said they've never seen this level of hardware growth, and he thinks it lasts at least twelve months. He pointed to the neocloud build-out, consolidation, and people ripping out old gear.
+Lena: Cortex, the security operations platform, up fifty-three percent, or forty on a pro forma basis. XSIAM, their A-I security operations product, about eight hundred million of A-R-R, up sixty-five percent.
+Max: And the one that fits our thesis best, Prisma AIRS, their product for securing A-I itself. Models, agents, prompts. Almost a hundred seventy million of A-R-R, over a thousand customers, five quarters after launch. They call it the fastest-growing product in company history.
+Lena: That's the A-I-as-a-product story in one line. Customers paying to protect their A-I.
+Max: Geography was broad too. Americas up forty-two, Europe up forty, Asia-Pacific up twenty-six.
+Lena: Okay, and before you get carried away, the big deals. An eighty-three million dollar deal with a global bank, forty-six million with a consulting firm. Those are company examples, chosen by the company.
+Max: Noted. They're still big checks.
+Lena: Okay, my list. Gross margin, seventy-five point two percent, down a hundred seventy basis points from a year ago. Hardware component costs, and they expect that pressure all year. Hardware is only about ten percent of revenue, but still.
+Max: And they held operating margin above thirty percent anyway.
+Lena: They did. Second, and this is the big one for me. That sixty-six percent A-R-R growth includes CyberArk, which they've renamed Idira, and Chronosphere. Organic growth isn't disclosed. There's also a nine-figure migration from one frontier-lab customer in the observability numbers.
+Max: That's fair. The headline is flattered by acquisitions.
+Lena: It's very flattered. And tonight they added a third acquisition to the pile.
+Max: Okay, let's walk the lights. C-one star: next-gen security A-R-R on pace for twenty billion dollars by fiscal twenty-thirty. By our math, from nine point seven three today, they need roughly twenty-one percent a year to get there. From the new year-end guide, about twenty percent. The guide now says twenty-six to twenty-seven for this year. And they raised it.
+Lena: Green, by a mile. I'd only add the asterisk: the tracker rule says use organic growth where it's disclosed, and it isn't. So, green, strengthened, with an acquisition footnote.
+Max: C-two: platformizations on pace for four thousand by fiscal twenty-thirty. They were at about twenty-five hundred in July. Our math says they need roughly ninety a quarter. They did a hundred and seventy.
+Lena: Green. Almost double the pace.
+Max: C-three: growth trend. Is this year's revenue and R-P-O guide growing faster than last year's actual? Last time this was yellow because the R-P-O guide decelerated.
+Lena: And here it gets interesting. Revenue now accelerates, guide of twenty-six to twenty-seven, versus about twenty-five last year. But the full-year R-P-O guide is still nineteen to twenty percent, versus thirty-four percent last year. They didn't raise it.
+Max: Even though R-P-O grew thirty-five percent this quarter, and they guide thirty-four to thirty-five for next quarter.
+Lena: Right, so by the letter, it stays yellow. Our suggestion: C-three, the growth trend, stays yellow, with a clear flip test. If the full-year R-P-O guide gets raised in February, or R-P-O keeps tracking above about thirty percent, it goes green.
+Max: So Palo Alto: green star, green, yellow. Overall green. Same lights, much stronger evidence.
+Lena: And on the buy rules, it's still not add-worthy because of that yellow. So hold, no new money.
+Max: Which, after tonight, is going to sting a little.
+
+Lena: We've got a caller, and she's made up, before anyone emails. Jo spent years running security at a big bank in the north of England. She's bought a lot of firewalls. Jo, hi.
+Jo: Hiya. Yes, more firewalls than I'd like to admit.
+Max: Jo, Arora's pitch tonight is that A-I is creating so many vulnerabilities that companies can't patch fast enough. He said critical and severe vulnerabilities are being found at about seven times last year's monthly rate. Does that match what security teams feel?
+Jo: The number is theirs, so I can't check it. But the feeling is real. Every patch is a risk. You patch too fast, you break production. You patch too slow, you get breached. When that pressure goes up, the buyer wants fewer vendors and one throat to choke.
+Lena: Which is platformization.
+Jo: Which is platformization, yes. And honestly, I've been on both sides of that. Consolidating saves money and saves your team. But once you're on one vendor's platform, you've handed them a lot of pricing power. Three years later, the renewal conversation is very different.
+Max: Palo Alto says platformized customers are two-thirds of next-gen A-R-R, with net retention above a hundred and twenty percent.
+Jo: That retention number tells you customers expand once they're in. It doesn't tell you they're thrilled. Those are different things. But for an investor, expansion is what pays.
+Lena: What about virtual patching? They say it's a big opportunity across about seventy thousand network security customers.
+Jo: It's a sensible product. You shield the hole while you test the real patch. If the patch flood lasts as long as they say, eighteen months or more, that's a real tailwind. If things calm down, it's a nice feature.
+Max: And the A-I lab deal? Would you, as a buyer, want your firewall company training your models?
+Jo: Ha. Depends on the bank. Some want everything on-premise and sovereign, and they'd like one trusted vendor. Others would think, hang on, that's my security vendor, now also my model vendor, now also my compute vendor. Concentration risk. I'd want to see it work for a year first.
+Lena: Thanks, Jo.
+Jo: Cheers. Go patch something.
+
+Max: So, Applied Compute. Here's what we know from the release and the call. It's a platform for post-training and running open-weight A-I models. It hit over a hundred million in annualized revenue within eighteen months of being founded. Four and a half billion, all stock, expected to close in Palo Alto's fiscal third quarter.
+Lena: And then Arora said this, quoted by CNBC. "If it works, I think this will dwarf the ability that we have in cybersecurity. This could be bigger than what we do."
+
+Max: That's the most Nikesh sentence ever spoken.
+Lena: It's a C-E-O telling you his new side business might be bigger than his actual business. On earnings night. That's either vision or a warning label.
+Max: Can it be both? The logic is actually clean. Arora says open-weight models went from under five percent of token traffic to over sixty percent in a year. Enterprises want to run those models on their own data, securely, sometimes in sovereign clouds. Nobody big does that securely today. Palo Alto already has the C-I-O relationships.
+Lena: That's his framing, and the sixty percent stat is his. Here's what it costs. Up to a hundred basis points off operating margin this year, up to two hundred next year, back to twenty-nine to thirty percent in fiscal twenty-nine. Plus they want a hundred-plus megawatts of inference capacity over three to five years, with capex under three billion through twenty-thirty.
+Max: They said that's about half of this year's free cash flow. And they're getting about five hundred million of cash and prepaid compute with the company.
+Lena: And dilution. Back-of-envelope, four and a half billion at around three forty a share is about thirteen million shares. Call it one and a half percent of the company. Not huge. But it's the third big acquisition feeding the same A-R-R number, after CyberArk and Chronosphere.
+Max: And the target is over a billion dollars of next-gen A-R-R from Applied Compute by fiscal twenty-nine.
+Lena: Which, for our tracker, is exactly the problem. That billion lands right in the C-one star metric. The twenty-billion target gets easier to hit by buying things. That's why the tracker already has an idea on the list, an organic versus reported toggle.
+Max: Okay, I'll give you that. Suggestion, then: ask Palo Alto to disclose organic next-gen A-R-R, and if they won't, score C-one on reported minus the big deals, as best we can.
+Lena: Agreed. That's my one real worry about Palo Alto. Not the quarter. The quarter was great. It's that the scoreboard keeps changing shape.
+Max: Quick reset for anyone just joining. Palo Alto beat, raised more than the beat, and is buying an A-I lab. Lights unchanged: green star, green, yellow. Overall green. Still to come, a name that might go from red to green, a record quarter that the market hated, and a cash-flow light that just broke.
+Lena: Fun night.
+
+Max: Okay, Duolingo. The red name. Remember, last time Lena was halfway through writing the obituary.
+Lena: I was drafting a keep-or-sell memo, which is a very different document. Thank you.
+Max: Third quarter, reported November third. Daily active users, sixty-five million, up twenty-nine percent. Last quarter it was up twenty-three. So user growth accelerated, again.
+Lena: Bookings, three sixteen million, up twelve percent. Last quarter it was up eight. That's four points of acceleration. Subscription bookings up sixteen.
+Max: And the stock went from one twenty-eight to one sixty-one the next day. Up about twenty-six percent at the close, and around thirty-five at one point.
+
+Lena: Since October first, it's up about nine percent, from one forty-seven to one sixty. The only one of our five that's up in this window.
+Max: And they raised. Full-year bookings guide, one point two nine six billion. Twelve percent growth, the top of their ten to twelve range. Before, it was around one point two eight five. And the quarter beat their own bookings guide of three oh seven by about three percent.
+Lena: The Street piled in afterward. Wells Fargo upgraded from underweight to equal weight and took its target from eighty to a hundred and twenty. U-B-S went from one fifty to one eighty. Several others raised. That's an up cluster, which never scores, but it's a mood shift.
+Max: Lights. C-one star: bookings versus their own full-year guide. Beat the quarter, raised the year.
+Lena: Green. By the template, that's the definition of green. So, from yellow to green.
+Max: C-two: paid subscriber growth. Thirteen point one million, up fourteen percent.
+Lena: And this is where I stay grumpy. Twenty-eight, twenty-one, seventeen, now fourteen. That's the third straight quarter of deceleration. Stays red.
+Max: Management will tell you that's by design. They're prioritizing teaching and user growth, and they said they'll gradually put more focus on bookings.
+Lena: Sure, and the tracker says to record that explanation but not override the light. Red is red.
+Max: C-three: bookings growth trend. Eight percent last quarter, twelve this quarter.
+Lena: Accelerated. Green, from red.
+Max: So green star, red, green. Two of three green. Overall green.
+Lena: Which means, if Augusto and the advisor accept it, Duolingo goes from red to green in one report, and the kill-committee trigger, two consecutive overall reds, lapses.
+Max: Antonio Linares, who's a big Duolingo bull, posted yesterday that names like Palantir, Hims and Duolingo can grow free cash flow per share without growing capex. His line: Wall Street thinks the A-I winners are the ones spending the most on G-P-Us, he thinks it's the ones that need them least.
+Lena: Nice line. Duolingo's adjusted margin did drop four points from a year ago, though. So "doesn't need G-P-Us" isn't the same as "margins go up." My one ask: keep daily active user growth written down as the invalidation test. If D-A-U growth rolls over while subscribers keep slowing, the engagement story stops working.
+Max: Deal. Hold on the buy rules, since one criterion is red.
+
+Lena: Palantir. We did a full special on November second, so short version.
+Max: Short version: revenue two point three one billion, up ninety-six percent. U-S commercial revenue, nine eighty-four million, up a hundred and forty-eight percent. It passed U-S government for the first time.
+Lena: And the stock? A hundred and ninety on October first. One fifty-seven tonight. Down about eighteen percent. And down about twelve percent since the night it reported, from one seventy-eight.
+Max: A lot of that is the market, not Palantir. November fifth, the Nasdaq had its worst day in about nineteen months, down about five and a half percent, on fears that the midterms would bring tighter rules on A-I data centers. Palantir fell almost ten percent that day.
+Lena: And October sixteenth, a software selloff, down about seven. Palantir was the most expensive stock in the room, and when the room panics, the most expensive one falls hardest.
+Max: Meanwhile, the analysts went the other way. Truist, Piper Sandler, Morgan Stanley, Phillip Securities all raised targets after the quarter. Even R-B-C, which is a sell, raised from ninety to a hundred thirty.
+Lena: Lights. C-one star: U-S commercial revenue versus their own full-year guide. They raised the guide from at least a hundred thirty-four percent growth to at least a hundred forty-three.
+Max: Green. Third raise this year.
+Lena: C-two: U-S commercial growth trend. A hundred forty-nine last quarter, a hundred forty-eight now. Flat, within the two-point tolerance.
+Max: Green. Growing a hundred and forty-eight percent and calling it flat is a very Palantir problem.
+Lena: C-three: U-S commercial customer count growth. And here's the one. Six hundred eighty-six customers, up twenty-nine percent. The quarter before it was thirty-five, and before that forty-two.
+Max: Still adding customers. Up five percent from last quarter.
+Lena: Still adding, yes. But the template is clear. Decelerating more than two points, two quarters in a row, is red. Forty-two, thirty-five, twenty-nine.
+
+Max: Okay. I hate it, but okay. Suggestion: C-three, customer-count growth, goes from yellow to red. Overall stays green, two of three.
+Lena: And I'd add the stuff from our special. Total contract value up only six percent. Remaining deal value up two percent from last quarter. The C-F-O said several eight-figure deals were shorter than usual.
+Max: And one member in the ten A-M chat made the case that short contracts don't show up fully in backlog, so the slowdown is an accounting illusion.
+Lena: That's his argument, not something we verified for Palantir. Plausible, but unproven. Here's the flip test. If customer growth holds or accelerates next quarter, C-three goes back to yellow. If it drops into the low twenties, that's three quarters of slowdown, and I'd want a real conversation.
+Max: Big customers are spending a lot more, though. Fewer new logos, bigger checks.
+Lena: Which is fine until the checks stop growing.
+
+Max: Alphabet. October twenty-eighth. Google Cloud revenue, thirty point seven billion. Up a hundred and three percent.
+Lena: A trillion-dollar company's cloud business more than doubled in a year.
+Max: Last quarter it was up eighty-two. So it accelerated by twenty points. Cloud operating margin, thirty-six percent. Cloud backlog, five hundred sixty-one billion, up from about five fourteen.
+Lena: And the stock fell almost thirteen percent the next day. From three twenty-five to two eighty-four. It's two eighty-two tonight, down about sixteen percent since October first.
+Max: Because?
+Lena: Because total revenue missed slightly, one twenty-seven point six versus one twenty-eight point two expected. Ads missed by about one point four billion. And free cash flow was negative nine billion dollars.
+
+Max: Negative. For Alphabet.
+Lena: Second negative quarter in a row. Minus five point nine in the second quarter, minus nine point one in the third. Capex was fifty-one billion in one quarter.
+Max: In fairness, that quarter included a five point two billion payment for an old European Commission fine, and they're building inventory for T-P-U system sales, the chips they now sell to other companies.
+Lena: True. Even without the fine, by our math it's still about minus four billion. And earnings per share took a fifty-five cent hit from a markdown on their SpaceX stake, which is noise for us.
+Max: And next year capex goes up significantly. CNBC's framing is over three hundred billion.
+Lena: The analysts didn't love it. Bank of America cut from four thirty to three eighty. Scotiabank, KeyBanc and TD Cowen cut too. That's a down cluster. The rule says a down cluster means re-read the star metric, never sell on it.
+Max: And the star metric doubled. So, lights. C-one star: Google Cloud growth trend. Eighty-two to a hundred and three.
+Lena: Green.
+Max: C-two: capex-to-revenue conversion plus backlog. Our calculation: cloud revenue grew about fifteen and a half billion year over year, capex grew about twenty-seven and a half. So fifty-seven cents of new cloud revenue for every new capex dollar, up from fifty cents last quarter. And backlog up about forty-seven billion.
+Lena: Both improving. Green.
+Max: C-three: free cash flow trend.
+Lena: And the template says red if free cash flow is negative two quarters in a row. It is.
+Max: Even with a fine in there?
+Lena: Even with the fine. The rule doesn't have a fine exception, and it's still negative without it. Suggestion: C-three, the cash-flow trend, goes from yellow to red. The pilot episode flagged this exact risk back in October.
+Max: Overall still green. Green star, green, red.
+Lena: Here's the honest tension, and it's the same one Linares was poking at. The cloud business is the best it's ever been. But the company paying for it is burning cash to build it. If the backlog converts, this light flips back green. If capex outruns it, two reds aren't far away.
+Max: I'll take the cloud number. Doubling at that size is ridiculous.
+
+Lena: And I'll take the cash-flow number. Ridiculous in the other direction.
+
+Max: Robinhood. We covered it in the New Rails special last week, so let's stick to the lights.
+Lena: The stock first, because it's ugly. A hundred eleven on October first. Sixty-nine tonight. Down about thirty-eight percent. Worst of the five by a lot.
+Max: November fifth, down ten in the Nasdaq rout. Then Monday, down about seven and a half, with Bitcoin sliding to its lowest since July. Goldman trimmed its target from one twenty-eight to one fifteen, still a buy.
+Lena: And Investing.com reported a proposed insider sale and a lawsuit from Louisiana's attorney general against the prediction markets business. That came from an A-I-assisted article, so treat the details carefully.
+Max: Third quarter, reported October twenty-seventh. Transaction revenue, eight sixty-seven million, up nineteen percent. Options up thirty-one, equities up forty-one, event contracts a hundred seventy-three million. Gold subscribers, five point two million, up thirty-four percent.
+Lena: Crypto revenue, a hundred twenty million, down fifty-five percent. Last quarter it was down thirty-eight.
+Max: And October. Net deposits fifteen billion in a single month. Funded customers twenty-eight point nine million. Event contracts traded up a hundred thirty-six percent from a year ago.
+Lena: Crypto volume seventeen billion, down forty-eight percent from a year ago. Platform assets down three percent in the month.
+Max: Lights. C-one: transaction revenue growth trend. Forty-four percent last quarter.
+Lena: Nineteen this quarter. A twenty-five point drop in one quarter. By the template, one quarter of deceleration is yellow. So, from green to yellow.
+Max: Fair. C-two: customer growth, funded customers and Gold.
+Lena: Both up from last quarter. Green.
+Max: C-three star: the on-chain build on schedule, plus the crypto revenue trend. Robinhood Chain has been live since July, and the company says it did over eighty billion of exchange volume in its first quarter.
+Lena: Company claim. And crypto revenue is negative year over year, so the template says yellow. The red trigger is crypto's share of transaction revenue falling three quarters in a row. By our math it was about twenty-one percent in the first quarter, thirteen in the second, fourteen in the third. It ticked up. So no red.
+Max: So yellow, green, yellow star. That's two yellows.
+Lena: Overall yellow. Suggestion: Robinhood goes from green to yellow. On the buy rules, a yellow thesis means no new money.
+Max: Hernán in the ten A-M group made the bull case nicely last month. Robinhood makes money on customers' assets, which grow with the market. That's a better long-run engine than lending.
+Lena: I like that framing. But for the next two quarters, the engine's running on crypto weather. Flip test: if transaction revenue growth holds at or above nineteen percent next quarter, C-one goes back to green.
+
+Max: Scoreboard. If the suggestions are accepted, A-I Verticals goes from four greens and a red to four greens and a yellow.
+Lena: Palo Alto, green star, green, yellow. Overall green, unchanged. Duolingo, green star, red, green. Red to green. Palantir, green star, green, red. Still green, but C-three, customer growth, goes red. Alphabet, green star, green, red. Still green, but C-three, free cash flow, goes red. Robinhood, yellow, green, yellow star. Green to yellow.
+Max: No starred light is red anywhere. So no kill-committee memos.
+Lena: Buy rules, one line. In A-I Verticals, zero of five are add-worthy, because every name has at least one non-green criterion. Four holds and one no-new-money.
+Max: My verdict. The businesses are running hot. Palo Alto raised more than its beat. Alphabet's cloud doubled. Palantir grew ninety-six percent. Duolingo turned the corner. The stocks fell anyway, mostly because the whole market got scared of A-I spending and the midterms.
+
+Lena: My verdict. Healthy, but the yellows and reds are moving into the third conditions, the trend lights. Customer growth, cash flow, transaction growth. That's usually where trouble shows up first.
+Max: Biggest risk?
+Lena: For me it's the scoreboard at Palo Alto. The C-one star metric is now growing partly by acquisition, and Applied Compute is designed to pour a billion dollars of A-R-R into it. If we can't see organic growth, we can't tell a great business from a great acquirer. Second place, Robinhood's dependence on crypto.
+Max: Mine is price. Four of these five are down double digits since October first. Fundamentals don't protect you from a de-rating, and if A-I sentiment cracks again, these go down together.
+Lena: Suggestions, quickly. Palo Alto lights unchanged, plus ask for organic A-R-R. Duolingo red to green, keep D-A-U as the invalidation test. Palantir C-three to red. Alphabet C-three to red. Robinhood C-one to yellow, overall yellow.
+Max: Dates. Tomorrow, Palo Alto's first regular session after this, and the analyst notes. After-hours moves can reverse by the open.
+Lena: Robinhood's November operating data, probably mid-December, date not confirmed. December third, the crypto review in the tracker, which matters for Robinhood. December fifteenth, the A-I Infrastructure Thesis Check after Broadcom.
+Max: Applied Compute is expected to close in Palo Alto's fiscal third quarter, so roughly February through April, pending regulators.
+Lena: And fourth-quarter earnings for Alphabet, Palantir, Robinhood and Duolingo, plus Palo Alto's next quarter, all land from late January through February. None of those dates are confirmed yet. We'll run the next A-I Verticals check once Palo Alto reports.
+Max: That's the show. Four greens and a yellow.
+Lena: And one A-I lab in the shopping cart. See you next time.

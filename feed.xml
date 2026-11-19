@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/wtr-bb1b9267bc824433/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Signal &amp; Noise is a personal podcast made for Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 20:39:49 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 20:23:45 -0500</lastBuildDate>
     <itunes:author>Signal &amp; Noise</itunes:author>
     <itunes:summary>Signal &amp; Noise is a personal podcast made for Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</itunes:summary>
     <itunes:subtitle>A personal deep-dive podcast made for Augusto Restrepo.</itunes:subtitle>
@@ -19,6 +19,62 @@
       <itunes:category text="Investing"/>
     </itunes:category>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Beat, Raise, and a $4.5B Side Quest</title>
+      <description>Thesis Check: AI Verticals (Palantir, Robinhood, Duolingo, Palo Alto Networks, Alphabet). News window Oct 1 – Nov 18, 2026, recorded a few hours after Palo Alto Networks' fiscal Q1 2027 report (Nov 18, after the close). Max (bull) and Lena (skeptic) lead with Palo Alto's beat-and-raise and its $4.5B all-stock deal for Applied Compute, then walk every ticker's three stop-light conditions.
+
+Palo Alto headline numbers (company release and call; consensus per LSEG via CNBC, FactSet via MarketWatch): revenue $3.44B (+39%) vs ~$3.31B; non-GAAP EPS $1.05 vs $0.97; NGS ARR $9.73B (+66%, reported, includes acquisitions; organic not disclosed) vs its own $9.54–9.56B guide; RPO $21.0B (+35%); record ~170 net new platformizations; gross margin 75.2% (-170 bp). FY27 guide raised: NGS ARR $11.475–11.525B (was $11.075–11.175B), revenue $14.52–14.57B (was $14.10–14.20B), non-GAAP EPS $4.26–4.30 (was $4.16–4.19). Applied Compute: $4.5B all stock, close expected fiscal Q3 2027; company targets &gt;$1B NGS ARR from it by FY29; op-margin dilution up to 100 bp FY27 / 200 bp FY28; capex under $3B through FY30.
+Stock: closed $339.92 (+9.9% in the regular session, before the report), ~$370.79 after hours at ~8:06 PM ET per Robinhood market data (+9%); Reuters reported about +10% to $368.60. After-hours prices can reverse by the open.
+
+Stop-lights (SUGGESTIONS ONLY for Augusto and the advisor; the tracker was not changed):
+- Palo Alto: C1★ NGS ARR on pace for $20B by FY30 GREEN (strengthened; organic caveat), C2 platformizations GREEN, C3 growth trend stays YELLOW (FY RPO guide still 19–20%). Overall GREEN, unchanged. Suggest asking for organic NGS ARR / an organic-vs-reported toggle.
+- Duolingo: C1★ bookings vs guide YELLOW-&gt;GREEN (beat, FY raised), C2 paid-sub growth RED (14%, third straight slowdown), C3 bookings growth RED-&gt;GREEN (8%-&gt;12%). Overall RED-&gt;GREEN; kill-memo trigger lapses; keep DAU growth as the invalidation test.
+- Palantir: C1★ GREEN (US commercial guide raised to &gt;=143%), C2 GREEN (149%-&gt;148%), C3 customer-count growth YELLOW-&gt;RED (42%-&gt;35%-&gt;29%). Overall GREEN.
+- Alphabet: C1★ Cloud growth GREEN (82%-&gt;103%), C2 capex-to-revenue conversion + backlog GREEN (our calc 0.50-&gt;0.57; backlog $561B), C3 FCF YELLOW-&gt;RED (negative two straight quarters: -$5.9B, -$9.1B; Q3 included a $5.2B EC fine). Overall GREEN.
+- Robinhood: C1 transaction-revenue growth GREEN-&gt;YELLOW (44%-&gt;19%), C2 customer growth GREEN, C3★ on-chain build + crypto revenue YELLOW. Overall GREEN-&gt;YELLOW (buy rules: no new money).
+Net: four greens and a yellow (was four greens and a red); no starred light red; zero of five add-worthy under buy rules v3.
+
+Our own arithmetic (not company figures): PANW net new NGS ARR ~ $630M; required NGS ARR CAGR ~20–21%; platformization pace ~90/qtr; Applied Compute dilution ~13M shares (~1.5%); Alphabet conversion ratio and ex-fine FCF (~ -$3.9B); Robinhood crypto share of transaction revenue (~21% / 13% / 14%).
+
+Unverified / company claims: organic NGS ARR not disclosed; Applied Compute revenue and ARR targets, the open-weight token-share figure and the vulnerability-rate figure are Palo Alto statements; Robinhood Chain volume is a company figure; the Louisiana lawsuit and Form 144 items come from an AI-assisted Investing.com article; a 10am.pro member's argument about Palantir backlog accounting is his view, not verified. Upcoming earnings dates are not company-confirmed.
+
+Chapters: 1. Beat, raise, and a four-and-a-half-billion-dollar side quest; 2. Inside Palo Alto's quarter; 3. Call-in: Jo, a former bank security chief; 4. Applied Compute: the side quest that could be the main quest; 5. Duolingo: from red to green in one report; 6. Palantir: the best quarter ever, and a light trips anyway; 7. Alphabet: Cloud doubles, cash burns; 8. Robinhood: crypto drags, and a light slips; 9. Verdict and dates ahead.
+
+Sources: Palo Alto Networks FQ1 FY27 press release and Applied Compute release (Nov 18); FQ1 call transcript (StockAnalysis); CNBC, Reuters (via CNA), Bloomberg Law, MarketWatch (via Morningstar), Investing.com, Seeking Alpha (Nov 18); Palantir Q3 2026 release and prior Signal &amp; Noise special (Nov 2); Duolingo Q3 2026 shareholder letter (Nov 3), Yahoo Finance, Benzinga, Investing.com, TipRanks; Alphabet Q3 2026 Ex.99.1, 10-Q and earnings call remarks, CNBC, Reuters (Oct 28); Robinhood Q3 2026 results (Oct 27) and October 2026 operating data (Nov 12), Investing.com (Nov 16); Reuters/CNBC/BBC on the Nov 5 selloff; IBD/Investing.com on the Oct 16 selloff and PAN-OS CVE; Antonio Linares on X (Nov 17); 10am.pro member discussion (paraphrased); Robinhood market data (quotes and daily history); Signal &amp; Noise tracker (2026-Q3) and buy rules v3. Jo is a fictional call-in guest; her comments are illustrative. Not investment advice.
+
+Chapters: 1. Beat, raise, and a four-and-a-half-billion-dollar side quest; 2. Inside Palo Alto's quarter: the guide went up more than the beat; 3. Call-in: Jo, a former bank security chief; 4. Applied Compute: the side quest that could be the main quest; 5. Duolingo: from red to green in one report; 6. Palantir: the best quarter ever, and a light trips anyway; 7. Alphabet: Cloud doubles, cash burns; 8. Robinhood: crypto drags, and a light slips; 9. Verdict: healthier than the prices say, and the dates ahead.</description>
+      <itunes:summary>Thesis Check: AI Verticals (Palantir, Robinhood, Duolingo, Palo Alto Networks, Alphabet). News window Oct 1 – Nov 18, 2026, recorded a few hours after Palo Alto Networks' fiscal Q1 2027 report (Nov 18, after the close). Max (bull) and Lena (skeptic) lead with Palo Alto's beat-and-raise and its $4.5B all-stock deal for Applied Compute, then walk every ticker's three stop-light conditions.
+
+Palo Alto headline numbers (company release and call; consensus per LSEG via CNBC, FactSet via MarketWatch): revenue $3.44B (+39%) vs ~$3.31B; non-GAAP EPS $1.05 vs $0.97; NGS ARR $9.73B (+66%, reported, includes acquisitions; organic not disclosed) vs its own $9.54–9.56B guide; RPO $21.0B (+35%); record ~170 net new platformizations; gross margin 75.2% (-170 bp). FY27 guide raised: NGS ARR $11.475–11.525B (was $11.075–11.175B), revenue $14.52–14.57B (was $14.10–14.20B), non-GAAP EPS $4.26–4.30 (was $4.16–4.19). Applied Compute: $4.5B all stock, close expected fiscal Q3 2027; company targets &gt;$1B NGS ARR from it by FY29; op-margin dilution up to 100 bp FY27 / 200 bp FY28; capex under $3B through FY30.
+Stock: closed $339.92 (+9.9% in the regular session, before the report), ~$370.79 after hours at ~8:06 PM ET per Robinhood market data (+9%); Reuters reported about +10% to $368.60. After-hours prices can reverse by the open.
+
+Stop-lights (SUGGESTIONS ONLY for Augusto and the advisor; the tracker was not changed):
+- Palo Alto: C1★ NGS ARR on pace for $20B by FY30 GREEN (strengthened; organic caveat), C2 platformizations GREEN, C3 growth trend stays YELLOW (FY RPO guide still 19–20%). Overall GREEN, unchanged. Suggest asking for organic NGS ARR / an organic-vs-reported toggle.
+- Duolingo: C1★ bookings vs guide YELLOW-&gt;GREEN (beat, FY raised), C2 paid-sub growth RED (14%, third straight slowdown), C3 bookings growth RED-&gt;GREEN (8%-&gt;12%). Overall RED-&gt;GREEN; kill-memo trigger lapses; keep DAU growth as the invalidation test.
+- Palantir: C1★ GREEN (US commercial guide raised to &gt;=143%), C2 GREEN (149%-&gt;148%), C3 customer-count growth YELLOW-&gt;RED (42%-&gt;35%-&gt;29%). Overall GREEN.
+- Alphabet: C1★ Cloud growth GREEN (82%-&gt;103%), C2 capex-to-revenue conversion + backlog GREEN (our calc 0.50-&gt;0.57; backlog $561B), C3 FCF YELLOW-&gt;RED (negative two straight quarters: -$5.9B, -$9.1B; Q3 included a $5.2B EC fine). Overall GREEN.
+- Robinhood: C1 transaction-revenue growth GREEN-&gt;YELLOW (44%-&gt;19%), C2 customer growth GREEN, C3★ on-chain build + crypto revenue YELLOW. Overall GREEN-&gt;YELLOW (buy rules: no new money).
+Net: four greens and a yellow (was four greens and a red); no starred light red; zero of five add-worthy under buy rules v3.
+
+Our own arithmetic (not company figures): PANW net new NGS ARR ~ $630M; required NGS ARR CAGR ~20–21%; platformization pace ~90/qtr; Applied Compute dilution ~13M shares (~1.5%); Alphabet conversion ratio and ex-fine FCF (~ -$3.9B); Robinhood crypto share of transaction revenue (~21% / 13% / 14%).
+
+Unverified / company claims: organic NGS ARR not disclosed; Applied Compute revenue and ARR targets, the open-weight token-share figure and the vulnerability-rate figure are Palo Alto statements; Robinhood Chain volume is a company figure; the Louisiana lawsuit and Form 144 items come from an AI-assisted Investing.com article; a 10am.pro member's argument about Palantir backlog accounting is his view, not verified. Upcoming earnings dates are not company-confirmed.
+
+Chapters: 1. Beat, raise, and a four-and-a-half-billion-dollar side quest; 2. Inside Palo Alto's quarter; 3. Call-in: Jo, a former bank security chief; 4. Applied Compute: the side quest that could be the main quest; 5. Duolingo: from red to green in one report; 6. Palantir: the best quarter ever, and a light trips anyway; 7. Alphabet: Cloud doubles, cash burns; 8. Robinhood: crypto drags, and a light slips; 9. Verdict and dates ahead.
+
+Sources: Palo Alto Networks FQ1 FY27 press release and Applied Compute release (Nov 18); FQ1 call transcript (StockAnalysis); CNBC, Reuters (via CNA), Bloomberg Law, MarketWatch (via Morningstar), Investing.com, Seeking Alpha (Nov 18); Palantir Q3 2026 release and prior Signal &amp; Noise special (Nov 2); Duolingo Q3 2026 shareholder letter (Nov 3), Yahoo Finance, Benzinga, Investing.com, TipRanks; Alphabet Q3 2026 Ex.99.1, 10-Q and earnings call remarks, CNBC, Reuters (Oct 28); Robinhood Q3 2026 results (Oct 27) and October 2026 operating data (Nov 12), Investing.com (Nov 16); Reuters/CNBC/BBC on the Nov 5 selloff; IBD/Investing.com on the Oct 16 selloff and PAN-OS CVE; Antonio Linares on X (Nov 17); 10am.pro member discussion (paraphrased); Robinhood market data (quotes and daily history); Signal &amp; Noise tracker (2026-Q3) and buy rules v3. Jo is a fictional call-in guest; her comments are illustrative. Not investment advice.
+
+Chapters: 1. Beat, raise, and a four-and-a-half-billion-dollar side quest; 2. Inside Palo Alto's quarter: the guide went up more than the beat; 3. Call-in: Jo, a former bank security chief; 4. Applied Compute: the side quest that could be the main quest; 5. Duolingo: from red to green in one report; 6. Palantir: the best quarter ever, and a light trips anyway; 7. Alphabet: Cloud doubles, cash burns; 8. Robinhood: crypto drags, and a light slips; 9. Verdict: healthier than the prices say, and the dates ahead.</itunes:summary>
+      <itunes:author>Signal &amp; Noise</itunes:author>
+      <enclosure url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-ai-verticals-2026-11-18.mp3" length="17914941" type="audio/mpeg"/>
+      <guid isPermaLink="false">thesis-ai-verticals-2026-11-18</guid>
+      <pubDate>Wed, 18 Nov 2026 20:23:45 -0500</pubDate>
+      <itunes:duration>00:29:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-ai-verticals-2026-11-18.transcript.txt" type="text/plain" language="en"/>
+      <podcast:chapters url="https://augustorpo.github.io/wtr-bb1b9267bc824433/episodes/thesis-ai-verticals-2026-11-18.chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>A $116 Billion Quarter and an Empty CEO Chair</title>
       <description>Thesis Check special: Nvidia Q3 fiscal 2027 (quarter ended Oct 25, reported Tue Nov 17, 2026 after the close; recorded ~3 hours later). Max (bull) and Lena (skeptic) go through the numbers, the first call with interim CEO Colette Kress and no founder, the commitments and guarantees, the stock's 28% slide, and what it does to the AI Infrastructure stop-lights. This is an extra episode; the full AI Infrastructure Thesis Check (Broadcom, TSMC, Korea memory, base-layer fund, Nvidia) still runs Dec 15, after Broadcom.
