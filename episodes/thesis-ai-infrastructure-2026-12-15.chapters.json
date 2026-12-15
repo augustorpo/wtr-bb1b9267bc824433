@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 8.0,
+   "title": "A hundred twenty-five billion, and a shrug"
+  },
+  {
+   "startTime": 200.28,
+   "title": "Broadcom: the raise"
+  },
+  {
+   "startTime": 438.24,
+   "title": "Broadcom: the Google question"
+  },
+  {
+   "startTime": 682.02,
+   "title": "Taiwan Semi: great numbers, ugly chart"
+  },
+  {
+   "startTime": 977.48,
+   "title": "Nvidia: the soap opera, briefly"
+  },
+  {
+   "startTime": 1197.16,
+   "title": "Call-in: who pays for all of this?"
+  },
+  {
+   "startTime": 1384.52,
+   "title": "E-W-Y: memory still rising, just slower"
+  },
+  {
+   "startTime": 1587.4,
+   "title": "Arty: the base layer and a year-end surprise"
+  },
+  {
+   "startTime": 1688.16,
+   "title": "Verdict and dates ahead"
+  }
+ ]
+}

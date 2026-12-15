@@ -1,0 +1,205 @@
+Max: One hundred twenty-five billion dollars. That's what Broadcom now says it'll sell in A-I chips next fiscal year. Up from one fifteen, so about nine percent higher than the target it gave just a quarter ago.
+
+Lena: And the stock, over our whole window, is basically flat. About three fifty, down roughly one and a half percent from three fifty-five in early October.
+Max: Which, honestly, makes it the winner. Taiwan Semi is down about a third. Nvidia is down about half.
+Lena: Half. From about two thirty-four to about one nineteen. The Nasdaq one hundred fund is down about sixteen percent over the same stretch. So this is the thesis that got hit hardest, in the market that got hit hard.
+Max: Two days did most of the damage. November fifth, the day after the midterms. The Democratic sweep had people worried about A-I and data-center regulation, and the Nasdaq fell about five and a half percent. Chip stocks fell more than twice that.
+Lena: And November twentieth. The day after Anthropic's big stock-market debut. The Nasdaq dropped another five percent, the Nasdaq one hundred briefly touched bear-market territory, and Nvidia fell fourteen percent on a report about an S-E-C look at its accounting.
+Max: Then a monster bounce the next Monday. We'll get to why.
+Max: Welcome to Thesis Check. Tonight is A-I Infrastructure. The picks and shovels. Broadcom for custom chips, Taiwan Semi for the factories, Nvidia for the G-P-Us, E-W-Y as our Korea memory proxy, and Arty as the base-layer fund.
+Lena: Last time we did this full thesis was early October. Five greens back then. Today the tracker says four greens and one yellow. The yellow is Nvidia, and that changed in November, after its earnings.
+Max: Quick rule refresher. Every name has three conditions. The starred one, the C-one star, is the anchor. If the star goes red, the whole name goes red. Otherwise it's majority rules. And price never scores.
+Lena: Which is going to be the whole tension of this episode. Because the numbers mostly held, and the prices absolutely did not.
+Max: Spoiler. Our read is that nothing flips tonight. Every change we talk about is a suggestion for Augusto and the advisor. The tracker stays as it is.
+Lena: And one buy-rules line for the thesis, version three. Two of five are add-worthy, meaning green with all three conditions green: Taiwan Semi and Arty. Both are below their two-hundred-day average, so both are re-check flags, not automatic buys. Broadcom and E-W-Y are hold. Nvidia is no new money.
+Max: Plan. Broadcom first, because that's the fresh earnings. Then Taiwan Semi with a caller who used to plan fab capacity. Then Nvidia, briefly, since it had its own episode in November. Then a caller who finances data centers, because that's where Lena thinks the real risk lives.
+Lena: I do think that.
+Max: Then E-W-Y, Arty, and the verdict.
+
+Lena: Okay. Broadcom reported fiscal fourth quarter on December ninth, after the close. Give me the headline.
+Max: Revenue about thirty-five and a half billion. Up ninety-seven percent from a year ago. Their own guide was about thirty-four point eight, Street was about thirty-five. Adjusted earnings per share three ninety-one, roughly double.
+Lena: And the part we actually score.
+Max: A-I semiconductor revenue, twenty-two point three billion. Up two hundred forty-five percent year over year. Their own guide was twenty-one point seven. So a beat of about three percent on the number they told us.
+Lena: And the custom chips, the X-P-Us?
+Max: Up two hundred seventy percent, about three quarters of all A-I revenue now. Full fiscal twenty twenty-six A-I came in at fifty-eight billion, which is exactly the raised target from September. And then the big one. Fiscal twenty twenty-seven, raised to one twenty-five from one fifteen.
+Lena: Plus next quarter's guide.
+Max: About thirty-eight point seven billion total, double last year. A-I alone about twenty-six billion, up a bit over two hundred percent.
+Lena: Fine. Walk the lights.
+Max: C-one star, A-I revenue versus Broadcom's own guide. They beat the quarter and raised the year. That's the textbook green. If anything, it got stronger.
+Lena: Agreed. No argument. That's the cleanest beat-and-raise in the thesis.
+Max: C-two, the growth trend in A-I revenue. Last quarter two twenty-one percent, this quarter two forty-five. Accelerating. Green.
+Lena: Here's where I want to plant a flag, though. Next quarter's guide is about two hundred nine percent growth. If they land there in March, that's a slowdown of more than thirty points. And the tracker's trend rule says slowing more than two points for one quarter is yellow.
+Max: So C-two could go yellow on a quarter where they sell twenty-six billion of A-I chips.
+Lena: By the letter, yes. That's the rule. It's a suggestion to flag now, so nobody's surprised on March third.
+Max: Okay, fair. Base effects. A year ago the comps get tougher.
+Lena: Which is exactly what a slowdown looks like from the inside. Moving on. C-three, non-G-A-A-P operating margin trend. This was already yellow.
+Max: And it stays yellow. Back in October we said December was the C-three test. Operating margin was a record sixty-eight in the prior quarter. This quarter, sixty-six point four. Down about one and a half points.
+Lena: One quarter down more than a point. Yellow. Not a second straight decline yet.
+Max: And here's the nice part. Next quarter they guided operating margin to about sixty-six, flat. So the March print is the swing. If operating margin lands at roughly sixty-five and a half or better, within a point of this quarter, C-three goes back to green.
+Lena: And if it slips under that, it's two declines in a row. Red.
+Max: Then gross margin. That's not a scored line, but it's the thing you mention.
+Lena: It is. Gross margin was seventy-three this quarter, guided to about seventy-one next. Down about two points, because the custom chips carry more and more expensive memory. Hock Tan basically said, don't assume gross margin is static. It won't be.
+Max: But operating margin holds because spending is tight. That's the Broadcom magic trick. Gross margin falls, operating margin doesn't.
+Lena: For now. A magic trick is also something that stops working when you look closely.
+Max: Wow.
+Lena: Overall, still green. Star green, C-two green, C-three yellow. Buy-rules phrase: hold.
+Max: Oh, and they raised the dividend about eleven percent and authorized up to twenty billion of buybacks through the end of twenty twenty-seven. Hock Tan also said demand from his frontier-model customers still exceeds his ability to supply.
+Lena: Company claim. A good one to hear, but a claim.
+
+Lena: Now the stock. Because the reaction was weird.
+Max: It was a slow burn. Up about two percent the day after the report. Then up almost nine percent the next day, Friday, to about three fifty-one.
+Lena: And the Friday move had a second engine. Citi put out a note saying, quote, "We believe Google demand is increasing." Kept a buy and a five fifteen target, and named Broadcom its top compute pick for twenty twenty-seven.
+Max: Which matters because of November twentieth.
+Lena: Right. On November twentieth, the analyst Ming-Chi Kuo said his industry survey showed Google cutting twenty twenty-seven shipments of a Broadcom-designed T-P-U by about a million units. Roughly twenty percent. Maybe shifting some work to MediaTek. Broadcom fell about twelve percent that day.
+Max: And neither Google nor Broadcom confirmed that. It's one analyst's survey.
+Lena: Unverified, both ways. Citi's view is also just Citi's view. But here's the bit that bugs me. Citi estimates Google is thirty-five to forty percent of Broadcom's sales. That's one customer.
+Max: And Hock Tan says four customers will be shipping custom chips in volume next year, and at least five next-generation chips for four customers the year after. Plus they're working with all five big frontier labs on the roadmap past that.
+Lena: Four customers is better than one. But if one of the four is close to forty percent, the stock trades on that one's mood.
+Max: And remember October, when Broadcom agreed to lend Anthropic money to rent compute? Hock Tan was asked about those backstops on the call. He said Anthropic going public helps, and he expects the labs to outgrow, his word, the crutches.
+Lena: Which is a nice way of saying the vendor is still partly funding the customer. It's smaller than the chip sales. But it's the thread I'd pull if things go wrong.
+Max: Also worth saying. The low for the window was November fifth, about two ninety-two. From there to three fifty is up about twenty percent. So it's been a round trip, not a straight line.
+Max: Okay, so what do the analysts think overall?
+Lena: Mixed, leaning down on targets. After the print, Wells Fargo cut from five forty-five to four seventy-five, about thirteen percent lower. Morgan Stanley from five oh five to four seventy, about seven percent lower. Jefferies from five fifty to five hundred, about nine percent lower. And Goldman cut in November. That's four cuts in about six weeks.
+Max: While the company raised guidance.
+Lena: While the company raised guidance. By the tracker's rule, that's a down cluster. Three or more firms moving the same way in about a month and a half. It never scores. It just tells us to re-read the star.
+Max: And we did. The star is green. Strengthened, even.
+Lena: Agreed. Robinhood still shows forty-eight buys, three holds, zero sells. Mean target around four ninety. But that consensus hasn't been refreshed since late October, so it's getting close to stale. One for the advisor.
+Max: Here's my daring comment. The stock is the best performer in this thesis because it's the one where the numbers are the easiest to believe. Custom chips, booked capacity, a raised year. Everybody else had a story problem. Broadcom had a customer-concentration problem, and it answered with a raise.
+Lena: And mine. Down from three fifty-five to three fifty while the business nearly doubled is not "the market ignoring it." It's the market saying the multiple is coming down, because rates are up and the customers' funding is getting harder. We'll get to that with our second caller.
+Max: Suggestions for Broadcom, then. Keep all three lights. Flag March third as a double test. C-three could go back to green on a flat margin. C-two could go yellow on the slower growth guide.
+Lena: A swap. Overall stays green unless the star breaks. And the star breaks only if they cut that one twenty-five or miss their own quarterly A-I number by more than two points.
+
+Max: Taiwan Semi. And Lena, I want you to say the price part, because I can't.
+Lena: From about four seventy-three in early October to about three seventeen tonight. Down about a third.
+
+Max: And the business, meanwhile?
+Lena: Let's be fair to it. Third quarter, reported October fifteenth. Revenue about forty-six point seven billion dollars. That beat the top of their own guide by about two percent. Up about forty-one percent from a year ago.
+Max: They raised the full-year growth target to about forty-four percent, from slightly above forty. Fourth-quarter guide, fifty-two to fifty-four billion. That's about fourteen percent more than the third quarter at the midpoint.
+Lena: And the monthly sales since then. October about five hundred eighty-seven billion Taiwan dollars, up about sixty percent from a year ago. November about five sixty-two, up about sixty-three and a half percent.
+Max: October was their best month of the year, by the way.
+Lena: And November sixteenth, another six percent down. That was the week Jensen Huang stepped away from Nvidia, plus talk of tighter U-S chip controls.
+Max: And November was down about four percent from October, and the stock fell about five percent that day.
+Lena: On a month that grew sixty-three percent year over year. Which tells you what mood we're in.
+Max: Let's bring in a caller who's lived inside these monthly numbers. Aroha, you there?
+Aroha: Kia ora, I'm here. Thanks for having me.
+Lena: Aroha is a fictional guest, made up for this show. A former fab capacity planner, now a consultant in Auckland. Aroha, one month down four percent. Signal or noise?
+Aroha: Mostly noise. Monthly revenue moves with wafer shipment timing and the exchange rate. What matters is the quarter. If you add October and November, they're already about two thirds of the fourth-quarter guide, using their own exchange-rate assumption. December only needs to come in a bit below November to hit the middle.
+Max: So the quarter's on track.
+Aroha: On my napkin, yes. That's your arithmetic, not theirs, and the currency can shift it a bit. But nothing in those two months says the guide is in trouble.
+Lena: So what's actually driving the stock down a third?
+Aroha: Mostly things outside the fab. The big drops lined up with the market-wide days. The midterm selloff on November fifth. The Nvidia leadership mess. Then December seventh, when the Taiwan market fell about five percent on worries about tighter export controls and how A-I servers get shipped. Taiwan Semi is over forty percent of that index, so it takes the hit.
+Max: Export controls are a real risk for them, though.
+Aroha: They're a real risk for the whole chain. But they show up first at the customer, the server makers, the shipping paperwork. The wafers still get made. If controls ever cut actual wafer demand, you'd see it in the monthly sales within a couple of months. So far it's the opposite.
+Lena: One more. Gross margin slipped from about sixty-eight to sixty-six. Should I care?
+Aroha: A little. They blamed the two-nanometer ramp and the overseas fabs. That's the cost of growth, not a pricing problem. If it dropped while revenue also slowed, then I'd worry.
+Lena: Thanks, Aroha.
+Aroha: Cheers, both of you. Enjoy the volatility.
+Max: Okay, the lights. C-one star, revenue versus Taiwan Semi's own guide. Beat the top of the range, raised the year, and the fourth quarter is tracking. Green.
+Lena: Green. C-two, H-P-C share of revenue. That's the high-performance computing bucket, mostly A-I. Sixty-six percent last quarter, sixty-eight now. Green.
+Max: C-three, advanced nodes, seven nanometer and below, as a share of wafer revenue. Seventy-seven to seventy-nine. Two nanometer alone is already eight percent. Green.
+Lena: All green. Overall green. And that's important, because the Q-four tracker just carried these lights forward from October. The October numbers actually support them.
+Max: Buy-rules phrase: add-worthy, but about twenty percent under the two-hundred-day average. Re-check, not automatic buy.
+Lena: Analysts mostly stayed put. Twenty buys, one hold on Robinhood. Bernstein raised its target in early November. And Goldman raised its Taiwan-listed target today, Taipei time, and lifted its capex forecasts for the next two years.
+Max: What flips something in January? Next earnings is January fourteenth, still tentative. If H-P-C share falls two quarters in a row year over year, C-two goes red. If they guide twenty twenty-seven weakly or cut capex, I'd watch the star.
+Lena: And the capex number for twenty twenty-seven is the one everyone's waiting for. That's the real January headline.
+
+Lena: Nvidia. We did a whole episode on its earnings November seventeenth, so no re-run. Just what's happened since.
+Max: Which is a lot.
+Lena: Which is a lot. Three days after earnings, November twentieth, Reuters reported the S-E-C was exploring possible accounting issues. Stock down fourteen percent that day.
+Max: Then Monday, November twenty-third, the board reinstated Jensen Huang as C-E-O. Eleven days after he'd resigned. Stock up about thirty-one percent. Best day since two thousand three.
+Lena: The board said it had input from senior levels of the U-S government. Then the stock gave almost all of that back over the next two weeks.
+Max: December fourth, Nvidia said its quarterly filing would be late, citing material weaknesses in internal controls, tied to senior management's relationships. Down about eight percent.
+Lena: December ninth, they filed it. And it says the S-E-C, the Justice Department, Commerce and some states are investigating various matters. Export compliance, a customer called Megaspeed, the C-E-O's relationships, board decisions.
+Max: To be fair to them, they said the weaknesses didn't cause a restatement. The numbers they reported stand.
+Lena: True. But they also said they're reviewing chip deliveries in Taiwan, and potential export fines could be material. They can't estimate the size yet. And today, Reuters reported Nvidia told Chinese customers it's suspending shipments of four chips that actually comply with U-S rules. Down about three and a half percent.
+Max: So, from about two thirty-four to about one nineteen. Down about half for the window. Way under the two-hundred-day average, which is around two hundred. That's about forty percent below it.
+Lena: Now, the lights. No new earnings, so by the rules nothing changes. C-one star, beat-and-raise, is green. They beat their own revenue guide by about seven percent and guided the next quarter above it.
+Max: C-two, data-center growth trend, yellow. One seventeen percent down to one ten.
+Lena: C-three, gross-margin trend, red. Guided to seventy-one to seventy-two, from about seventy-five. More than a point and a half down.
+Max: All three different, so overall yellow. Buy rules: no new money.
+Lena: What the February twenty-fourth print needs, tentatively dated. For the star to stay green, revenue above the one thirty billion midpoint, and the next quarter guided above that. Revenue under about one twenty-six, the bottom of their range, and the star goes red. Then the whole name goes red, and that's a keep-or-sell memo within a week.
+Max: And on margin, they said this quarter is the bottom. If the next guide is flat or up, C-three can start healing.
+Lena: Bull case, quickly. Antonio Linares posted that the market is now paying about two point seven times less for each dollar Nvidia earns than for Costco and Walmart.
+Max: That's the whole bull case in one line. Investigations don't change what a hyperscaler pays for a rack.
+Lena: Linares also posted, two weeks ago, that A-M-D's chiplet approach is giving Nvidia a run for its money. So even the bulls are hedging.
+Max: Ha. Fair.
+Lena: My suggestion. The tracker scores the business, not the boardroom. Nothing in it captures governance or legal risk. I'd ask the advisor to add a non-scoring watch line: the investigations, fixing those control weaknesses, and export compliance. It shouldn't move a light. But it should be written down.
+Max: I'll co-sign that. Even as the bull.
+
+Max: Quick reset, because we're about halfway. Broadcom raised its year. Taiwan Semi is beating its guide. Nvidia is yellow, with a legal overhang. And the prices are a disaster. So, Lena, your theory.
+Lena: My theory is that the chip numbers are the last thing to crack. The first thing is the money. Who funds the data centers that buy these chips. Let's get someone who does that for a living. Dwight, you on?
+Dwight: I'm on. Thanks.
+Max: Dwight's a fictional caller we made up. A data-center project-finance banker in New Jersey. Dwight, what changed this fall?
+Dwight: Three things, all in the last six weeks. First, rates. The Fed hiked again on December ninth, to four to four and a quarter, and signaled at least two more hikes next year. The ten-year has been sitting near five percent. Every data-center loan gets priced off that.
+Lena: Second?
+Dwight: Second, the customers. The Wall Street Journal reported OpenAI ended November at about fifty billion dollars of annualized revenue, roughly twenty percent below its own internal target for the quarter. That's reporting, not a company statement. But lenders read it.
+Max: And third?
+Dwight: Nscale. They paused construction on a huge West Virginia campus because they hadn't closed the financing. Anthropic was supposed to get about a third of the first phase. They say they expect to close in the first quarter.
+Lena: So the chain is: rates up, customer revenue under plan, a builder can't close a loan.
+Dwight: Right. And Nvidia's own filing said its neocloud partners have had delays raising capital. That's the chip seller saying it out loud.
+Max: Okay, but push back for me. Broadcom just said demand exceeds supply. Taiwan Semi's November was up sixty-three percent. Where's the crack in the actual orders?
+Dwight: There isn't one yet. And that's my point. In my experience, financing stress shows up in orders with a lag. Six months, maybe more. My guess is a lot of next year's chips were ordered before rates jumped. The real question is twenty twenty-eight capacity.
+Lena: So which of our five names is most exposed?
+Dwight: Whoever relies most on customers who need to borrow. Big cloud companies pay from cash flow. The labs and neoclouds borrow. Broadcom's biggest customer is Google, which has the cash. But Broadcom is also partly backstopping some lab compute. Hock Tan said Anthropic going public helps with that.
+Max: And Nvidia's the one with the biggest backstops.
+Dwight: That was in your November episode. Large guarantees and commitments. If I'm a lender, I'm watching that.
+Lena: Thanks, Dwight. That was cheerful.
+Dwight: Happy holidays.
+Max: I'll take the other side, briefly. Every single company in this thesis just reported or guided up. The money worry is real, but it's a forecast. The revenue is a fact.
+Lena: And the tracker scores facts. Which is why nothing flips tonight. But if I had to name the risk that turns these greens yellow next year, it's this one, not a chip shortage.
+
+Max: E-W-Y. Our Korea fund, standing in for memory. SK hynix is about twenty-two percent of it, Samsung about nineteen.
+Lena: And before anyone panics looking at a chart. Today the price dropped from about one thirty-nine to one nineteen, about fourteen percent. That is not a crash. The fund's year-end distribution, about sixteen dollars a share, went ex today. It gets paid on the eighteenth.
+
+Max: About eleven and a half percent of the price, in one payout.
+Lena: Mostly short-term capital gains and ordinary income, so it's taxable in a regular account. Counting the payout, the fund is down about thirty percent over the window. From about one ninety-two.
+Max: Still rough. And Korea didn't even get the full bounce. On November twenty-third, the day Nvidia jumped thirty-one percent, Seoul's main index fell more than three percent. Samsung and SK hynix both dropped.
+Lena: Timing, partly. Seoul had already closed before the Huang news came out. But a Korean wire headline that day said the index was off by about half from its peak. That's how heavy the selling got.
+Max: Ouch. But the companies inside it had a monster quarter.
+Lena: They did. SK hynix, late October. Operating profit about eighty-three trillion won. Up more than six times from a year ago. An eighty percent operating margin.
+Max: Eighty percent. For a memory company. That used to be a commodity business.
+Lena: Samsung's chip division made about one hundred six trillion won in operating profit, up from about eighty-nine the quarter before. That's up about nineteen percent in three months. Memory set records in both revenue and profit.
+Max: And SK hynix says it has long-term agreements with fourteen customers, covering more than half its capacity for twenty twenty-seven and twenty twenty-eight. Both companies say demand beats supply into next year. Company claims.
+Lena: Lights. C-one star, memory contract-price direction and momentum. This was yellow, and it stays yellow. TrendForce has regular D-RAM prices rising thirteen to eighteen percent in the third quarter, then ten to fifteen in the fourth, then five to ten in the first quarter of twenty twenty-seven.
+Max: Still rising.
+Lena: Still rising, just slowing for a third straight quarter. And look further out. TrendForce's table has the second half of twenty twenty-seven at zero to five percent. No quarter shows a decline. Red only happens if a forecast goes negative. That zero is the warning sign.
+Max: C-two, profit at SK hynix and Samsung memory. Both way up year over year. Green.
+Lena: C-three, next-year H-B-M pricing and long-term deals. TrendForce sees the average high-bandwidth memory price up about one hundred twenty percent in twenty twenty-seven, plus those long contracts. Green.
+Max: Overall green. Buy rules: hold, because of the yellow star. And it's under its two-hundred-day.
+Lena: Next tell is Micron's earnings on December seventeenth. Company-confirmed date. Not in the thesis, but it's the cleanest memory read before January.
+
+Max: Arty. The base-layer fund. Same story on the chart. A payout of about seven and a half dollars a share went ex today, mostly short-term gains.
+Lena: Counting that, it went from about eighty to about fifty-eight. Down about twenty-seven percent.
+Max: Lights are health checks here. C-one star, holdings still match the A-I tech theme. Top ten as of last week, per an aggregator: Broadcom, A-M-D, Taiwan Semi, Micron, I-B-M, Marvell, Oracle, Global Unichip, Naver, and Palantir.
+Lena: All A-I tech. Green. But notice the mix. I-B-M, Oracle and Palantir are software and services. And Nvidia isn't in the top ten on that list. If this drifts further from chips and hardware, it's less of a base-layer fund.
+Max: Unverified against the iShares file, though. Worth a check next quarter.
+Lena: C-two, expense ratio versus the baseline. Point four seven percent. Unchanged. Green.
+Max: C-three, assets above a billion with normal spreads. That's an invented threshold. Assets about three point two billion, down from about four point three in September, so down about a quarter. Still well above the line. Green.
+Lena: And spreads were normal in regular trading. The after-hours quote on Robinhood tonight was wide, but that's after hours.
+Max: All green. Add-worthy, but below the two-hundred-day. Re-check.
+Lena: One thing for Augusto, not a light. Both funds are paying out big, mostly short-term gains. In a taxable account, that's a tax bill nobody chose. Worth knowing before adding to either one in a taxable account next December.
+
+Max: Verdict time.
+Lena: Overall health: the evidence is intact, the prices are broken. Four greens and one yellow, same as the tracker. No starred condition is red. No kill-committee memo is due.
+
+Max: And the evidence actually got better in places. Broadcom raised its year. Taiwan Semi beat and raised. Memory profits are at records.
+Lena: Biggest risk, in one line. The money behind the buildout. Rates going up, customers missing their own revenue plans, and builders struggling to close loans. That hits orders with a lag, so it'll show up in guidance next year before it shows up in revenue.
+Max: Second risk, Nvidia's governance and legal overhang. That one's name-specific.
+Max: Remember October? We said December ninth was Broadcom's margin test. It didn't pass. Margin slipped. But the revenue raise was bigger than anyone asked for.
+Lena: Report card: B-plus with a note home about margins.
+Max: Buy-rules recap, once. Taiwan Semi and Arty add-worthy but below the line, so re-check. Broadcom and E-W-Y hold. Nvidia no new money. Nobody crossed into buy this week, and nobody dropped out.
+Lena: Suggestions, all for Augusto and the advisor, none applied.
+Max: Broadcom. Keep all three lights. C-one star, A-I revenue versus its own guide, green and stronger. Flag March third as a swap. C-three, operating margin, back to green if it holds near sixty-six. C-two, A-I growth trend, likely yellow if growth slows to about two hundred nine percent as guided. Refresh the stale consensus.
+Lena: Taiwan Semi. No change. All green, and the October data actually supports the carried lights. Write down the third-quarter numbers so it's not "carried" anymore.
+Max: Nvidia. No light change without an earnings report. Add a non-scoring watch line for governance, investigations and export compliance.
+Lena: E-W-Y. Keep C-one star, memory price momentum, at yellow. Note the zero-to-five percent forecast for late twenty twenty-seven as the red tripwire.
+Max: Arty. All green. Re-verify the top ten against the iShares file and watch the drift toward software.
+Lena: Dates to watch. December seventeenth, Micron earnings, confirmed. December eighteenth, those fund distributions get paid.
+
+Max: Around January tenth, Taiwan Semi's December sales. That's their usual timing. January fourteenth, Taiwan Semi earnings and the twenty twenty-seven capex number. Tentative.
+Lena: Late January is usually when SK hynix and Samsung report. Samsung says its board meets in late January on shareholder returns. Nscale says its financing should close in the first quarter.
+Max: February twenty-fourth, Nvidia earnings, tentative. The star test. March third, Broadcom, confirmed by the company. The swap test.
+Lena: And somewhere in all of that, the Fed. It said more hikes are likely next year.
+Max: Last word. The market's treating this like a bubble popping. The income statements look like a boom.
+Lena: And my last word. Both can be true for a while. Our job is to keep scoring the facts and not the mood.
+Max: That's Thesis Check. See you next week.
